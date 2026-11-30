@@ -10,7 +10,7 @@
     {
       "weekday": "Ut",
       "date": "1.12",
-      "houram": " 11:00-19:00",
+      "houram": " 12:00-19:00",
       "hourpm": ""
     },
     {
@@ -40,13 +40,13 @@
     {
       "weekday": "Ne",
       "date": "6.12",
-      "houram": " 10:00-18:00",
+      "houram": " 12:00-18:00",
       "hourpm": ""
     },
     {
       "weekday": "Po",
       "date": "7.12",
-      "houram": " 12:00-15:30",
+      "houram": " 12:00-17:00",
       "hourpm": ""
     },
     {
@@ -88,43 +88,43 @@
     {
       "weekday": "Po",
       "date": "14.12",
-      "houram": "",
+      "houram": " 11:00-17:00",
       "hourpm": ""
     },
     {
       "weekday": "Ut",
       "date": "15.12",
-      "houram": "",
+      "houram": " 11:00-19:00",
       "hourpm": ""
     },
     {
       "weekday": "St",
       "date": "16.12",
-      "houram": "",
+      "houram": " 11:00-18:00",
       "hourpm": ""
     },
     {
       "weekday": "Ct",
       "date": "17.12",
-      "houram": "",
+      "houram": " 11:00-19:00",
       "hourpm": ""
     },
     {
       "weekday": "Pa",
       "date": "18.12",
-      "houram": "",
+      "houram": " 11:00-17:00",
       "hourpm": ""
     },
     {
       "weekday": "So",
       "date": "19.12",
-      "houram": "",
+      "houram": " 10:00-18:00",
       "hourpm": ""
     },
     {
       "weekday": "Ne",
       "date": "20.12",
-      "houram": "",
+      "houram": " 10:00-18:00",
       "hourpm": ""
     },
     {
