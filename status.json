@@ -2,12 +2,6 @@
   "status": "ORIENTACNI OTEVIRACKA",
   "days": [
     {
-      "weekday": "Pa",
-      "date": "11.12",
-      "houram": " 12:00-17:00",
-      "hourpm": ""
-    },
-    {
       "weekday": "So",
       "date": "12.12",
       "houram": " 10:00-18:00",
@@ -124,6 +118,12 @@
     {
       "weekday": "Ct",
       "date": "31.12",
+      "houram": " Zav?eno",
+      "hourpm": ""
+    },
+    {
+      "weekday": "Pa",
+      "date": "1.1",
       "houram": " Zav?eno",
       "hourpm": ""
     },
