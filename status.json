@@ -2,18 +2,6 @@
   "status": "ORIENTACNI OTEVIRACKA",
   "days": [
     {
-      "weekday": "Ct",
-      "date": "24.12",
-      "houram": " Zavreno",
-      "hourpm": ""
-    },
-    {
-      "weekday": "Pa",
-      "date": "25.12",
-      "houram": " Zavreno",
-      "hourpm": ""
-    },
-    {
       "weekday": "So",
       "date": "26.12",
       "houram": " Zavreno",
@@ -125,6 +113,18 @@
       "weekday": "St",
       "date": "13.1",
       "houram": " 11:00-18:00",
+      "hourpm": ""
+    },
+    {
+      "weekday": "Ct",
+      "date": "14.1",
+      "houram": " 11:00-19:00",
+      "hourpm": ""
+    },
+    {
+      "weekday": "Pa",
+      "date": "15.1",
+      "houram": "",
       "hourpm": ""
     },
     {
